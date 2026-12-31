@@ -9,9 +9,11 @@ services you configure, with your own keys.
 
 ### Who is responsible
 AI Interview Assistant is free software by Leonardo Anceschi ("the author"). The author does not operate any
-server for the app and does not collect, receive or store data about you or your interviews. For the data you
-send to third-party services (below), each service is responsible under its own privacy policy; for the voices
-of the other participants, you decide whether and how to use the app.
+server for the app and does not collect, receive or store data about you or your interviews. The author is
+therefore neither the controller nor the processor of the data the app handles. For the data you send to
+third-party services (below), each service is responsible under its own privacy policy. You are responsible for
+how you use the app towards the other participants. If you contact the author (for example by opening an issue
+or by email), the data in your message is used only to reply to you.
 
 ### What the app processes and where it goes
 | Data | Where it goes | When |
@@ -51,9 +53,11 @@ servizi che configuri tu, con le tue chiavi.
 
 ### Chi è responsabile
 AI Interview Assistant è un software gratuito di Leonardo Anceschi ("l'autore"). L'autore non gestisce server
-per l'app e non raccoglie, riceve o conserva dati su di te o sui tuoi colloqui. Per i dati che invii ai servizi
-di terzi (sotto), ogni servizio ne risponde secondo la propria informativa; per le voci degli altri partecipanti,
-sei tu a decidere se e come usare l'app.
+per l'app e non raccoglie, riceve o conserva dati su di te o sui tuoi colloqui. L'autore non è quindi né
+titolare né responsabile del trattamento dei dati elaborati dall'app. Per i dati che invii ai servizi di terzi
+(sotto), ogni servizio ne risponde secondo la propria informativa. Sei tu a rispondere dell'uso dell'app verso
+gli altri partecipanti. Se contatti l'autore (per esempio aprendo una segnalazione o via email), i dati del tuo
+messaggio servono solo a risponderti.
 
 ### Quali dati tratta l'app e dove vanno
 | Dati | Dove vanno | Quando |
